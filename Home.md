@@ -5,10 +5,10 @@
 * insert feces (with images)
 * set app name
 * set app icon
-* fix warnings
 * wrong dots on calendar
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
 * manage user id from back end & delete post-query condition from front-end
 * user image disappeared
+* fix warnings
