@@ -6,6 +6,7 @@
 * set app name
 * set app icon
 * fix warnings
+* wrong dots on calendar
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
