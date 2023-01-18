@@ -1,5 +1,5 @@
 # TODO
-* remove hash noise from code
+* remove hash noise from code (back and front end)
 * insert meal
 * insert supplement
 * insert feces (with images)
