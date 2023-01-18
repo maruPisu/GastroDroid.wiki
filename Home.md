@@ -5,7 +5,7 @@
 * insert feces (with images)
 * set app name
 * set app icon
-* shut down warnings
+* fix warnings
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
