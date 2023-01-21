@@ -7,6 +7,7 @@
 * set app icon
 * fix warnings
 * SSL certificate
+* calendar localization
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
