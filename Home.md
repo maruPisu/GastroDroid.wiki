@@ -7,7 +7,7 @@
 * set app icon
 * fix warnings
 * SSL certificate
-* Translate existing code to Spanish
+* Translate existing strings to Spanish
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
