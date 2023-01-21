@@ -9,6 +9,8 @@
 * SSL certificate
 * calendar localization
 
+# DOING
+
 # DONE
 * adapt all calls to the new Utils.composeUrl
 * manage user id from back end & delete post-query condition from front-end
