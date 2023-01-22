@@ -8,6 +8,7 @@
 * fix warnings
 * SSL certificate
 * calendar localization
+* delete entries
 
 # DOING
 
