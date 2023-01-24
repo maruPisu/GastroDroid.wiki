@@ -9,6 +9,7 @@
 * SSL certificate
 * calendar localization
 * delete entries
+* modify entries
 
 # DOING
 
