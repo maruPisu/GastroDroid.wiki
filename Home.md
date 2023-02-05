@@ -5,13 +5,13 @@
 * insert feces (with images)
 * set app name
 * set app icon
-* fix warnings
 * SSL certificate
 * calendar localization
 * delete entries
 * modify entries
 
 # DOING
+* fix warnings
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
