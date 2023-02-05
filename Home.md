@@ -12,12 +12,12 @@
 
 # DOING
 * fix warnings
-* Generalize SymptomsInDay class and view
+* generalize SymptomsInDay class and view
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
 * manage user id from back end & delete post-query condition from front-end
 * user image disappeared
 * wrong dots on calendar
-* Translate existing strings to Spanish
+* translate existing strings to Spanish
 * remove hash noise from code (back end)
