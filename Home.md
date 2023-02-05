@@ -1,5 +1,8 @@
 # TODO
-* remove hash noise from code (back and front end)
+* remove hash noise from code (front end)
+* insert meal
+* insert supplement
+* insert feces (with images)
 * set app name
 * set app icon
 * SSL certificate
@@ -9,9 +12,7 @@
 
 # DOING
 * fix warnings
-* insert meal
-* insert supplement
-* insert feces (with images)
+* Generalize SymptomsInDay class and view
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
@@ -19,3 +20,4 @@
 * user image disappeared
 * wrong dots on calendar
 * Translate existing strings to Spanish
+* remove hash noise from code (back end)
