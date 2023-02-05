@@ -1,8 +1,5 @@
 # TODO
 * remove hash noise from code (back and front end)
-* insert meal
-* insert supplement
-* insert feces (with images)
 * set app name
 * set app icon
 * SSL certificate
@@ -12,6 +9,9 @@
 
 # DOING
 * fix warnings
+* insert meal
+* insert supplement
+* insert feces (with images)
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
