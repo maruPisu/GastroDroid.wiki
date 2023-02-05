@@ -9,6 +9,8 @@
 * calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
 * delete entries
 * modify entries
+* fill database
+* translate database
 
 # DOING
 * fix warnings
