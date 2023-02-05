@@ -6,7 +6,7 @@
 * set app name
 * set app icon
 * SSL certificate
-* calendar localization ![#f03c15]`probably can't do`
+* calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
 * delete entries
 * modify entries
 
