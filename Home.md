@@ -6,7 +6,7 @@
 * set app name
 * set app icon
 * SSL certificate
-* calendar localization
+* calendar localization ![#f03c15]`probably can't do`
 * delete entries
 * modify entries
 
