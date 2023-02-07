@@ -14,7 +14,6 @@
 
 # DOING
 * fix warnings
-* generalize SymptomsInDay class and view
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
@@ -23,3 +22,4 @@
 * wrong dots on calendar
 * translate existing strings to Spanish
 * remove hash noise from code (back end)
+* generalize SymptomsInDay class and view
