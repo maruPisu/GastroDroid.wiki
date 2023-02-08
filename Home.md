@@ -14,6 +14,7 @@
 
 # DOING
 * fix warnings
+*multiple choice of event in add button
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
