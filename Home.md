@@ -11,6 +11,7 @@
 * modify entries
 * fill database
 * translate database
+* periodical database backup
 
 # DOING
 * fix warnings
