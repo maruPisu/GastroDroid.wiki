@@ -12,10 +12,10 @@
 * fill database
 * translate database
 * periodical database backup
+* multiple choice of event in add button
 
 # DOING
 * fix warnings
-* multiple choice of event in add button
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
