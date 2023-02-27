@@ -16,6 +16,7 @@
 
 # DOING
 * fix warnings
+* viewBinding Migration https://www.youtube.com/watch?v=Fljt1jMmRtI&ab_channel=LearnAndroid
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
