@@ -12,7 +12,8 @@
 * fill database
 * translate database
 * periodical database backup
-* BUG #1 - Sometimes events don't show up even in dotted dates
+* BUG #1 - Sometimes events don't show up event in dotted dates
+* BUG #1 - Sometimes events don't show up symptom in symptom list
 
 # DOING
 * fix warnings
