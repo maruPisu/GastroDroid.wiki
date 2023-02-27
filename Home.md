@@ -12,7 +12,6 @@
 * fill database
 * translate database
 * periodical database backup
-* multiple choice of event in add button
 
 # DOING
 * fix warnings
@@ -25,3 +24,4 @@
 * translate existing strings to Spanish
 * remove hash noise from code (back end)
 * generalize SymptomsInDay class and view
+* multiple choice of event in add button
