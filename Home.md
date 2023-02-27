@@ -16,7 +16,6 @@
 * BUG #2 - Sometimes events don't show up symptom in symptom list
 
 # DOING
-* fix warnings
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
