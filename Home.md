@@ -12,6 +12,7 @@
 * fill database
 * translate database
 * periodical database backup
+* BUG #1 - Sometimes events don't show up even in dotted dates
 
 # DOING
 * fix warnings
