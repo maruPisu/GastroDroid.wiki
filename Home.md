@@ -17,7 +17,6 @@
 
 # DOING
 * fix warnings
-* viewBinding Migration https://www.youtube.com/watch?v=Fljt1jMmRtI&ab_channel=LearnAndroid
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
@@ -28,3 +27,4 @@
 * remove hash noise from code (back end)
 * generalize SymptomsInDay class and view
 * multiple choice of event in add button
+* viewBinding Migration
