@@ -1,8 +1,5 @@
 # TODO
 * remove hash noise from code (front end)
-* insert meal
-* insert supplement
-* insert feces (with images)
 * set app name
 * set app icon
 * SSL certificate
@@ -16,6 +13,9 @@
 * BUG #2 - Sometimes events don't show up symptom in symptom list
 
 # DOING
+* insert meal
+* insert supplement
+* insert feces (with images)
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
