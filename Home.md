@@ -14,8 +14,11 @@
 
 # DOING
 * insert meal
+  - allergen list
 * insert supplement
-* insert feces (with images)
+  - components list
+* insert feces 
+  - images
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
