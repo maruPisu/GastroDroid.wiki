@@ -9,6 +9,10 @@
 * fill database
 * translate database
 * periodical database backup
+* insert meal
+  - favourite meals (or fill with history element)
+* insert supplement
+  - favourite supplements (or fill with history element)
 * BUG #1 - Sometimes events don't show up event in dotted dates
 * BUG #2 - Sometimes events don't show up symptom in symptom list
 
