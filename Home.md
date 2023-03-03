@@ -14,9 +14,9 @@
 
 # DOING
 * insert meal
-  - allergen list
+- allergen list
 * insert supplement
-  - components list
+ - components list
 * insert feces 
   - images
 
