@@ -13,6 +13,7 @@
   - favourite meals (or fill with history element)
 * insert supplement
   - favourite supplements (or fill with history element)
+* insert today's energy
 * BUG #1 - queries sometimes are too slow
 
 # DOING
