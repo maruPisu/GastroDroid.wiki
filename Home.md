@@ -13,8 +13,7 @@
   - favourite meals (or fill with history element)
 * insert supplement
   - favourite supplements (or fill with history element)
-* BUG #1 - Sometimes events don't show up event in dotted dates
-* BUG #2 - Sometimes events don't show up symptom in symptom list
+* BUG #1 - queries sometimes are too slow
 
 # DOING
 * insert meal
