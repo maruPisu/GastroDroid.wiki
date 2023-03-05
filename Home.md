@@ -17,6 +17,7 @@
 * BUG #1 - queries sometimes are too slow
 
 # DOING
+* create API calls return id
 * insert meal
   - allergen list
 * insert supplement
