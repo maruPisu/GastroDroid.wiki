@@ -16,7 +16,6 @@
 * insert today's energy
 
 # DOING
-* create API calls return id
 * insert meal
   - allergen list
 * insert supplement
@@ -35,3 +34,4 @@
 * multiple choice of event in add button
 * viewBinding Migration
 * BUG #1 - queries sometimes are too slow (the problem was in the hash encoding, server side)
+* create API calls return id
