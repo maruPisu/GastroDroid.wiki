@@ -14,7 +14,6 @@
 * insert supplement
   - favourite supplements (or fill with history element)
 * insert today's energy
-* BUG #1 - queries sometimes are too slow
 
 # DOING
 * create API calls return id
@@ -35,3 +34,4 @@
 * generalize SymptomsInDay class and view
 * multiple choice of event in add button
 * viewBinding Migration
+* BUG #1 - queries sometimes are too slow (the problem was in the hash encoding, server side)
