@@ -14,6 +14,8 @@
 * insert supplement
   - favourite supplements (or fill with history element)
 * insert today's energy
+* insert symptom 
+  - show image after selecting the symptom
 
 # DOING
 * insert meal
