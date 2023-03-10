@@ -10,7 +10,6 @@
 * periodical database backup
 * insert meal
   - favourite meals (or fill with history element)
-  - delete allergens
 * insert supplement
   - favourite supplements (or fill with history element)
   - delete components
@@ -41,4 +40,5 @@
 * create API calls return id
 * insert meal
   - allergen list
+  - delete allergens
 * set app name
