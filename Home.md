@@ -10,8 +10,10 @@
 * periodical database backup
 * insert meal
   - favourite meals (or fill with history element)
+  - delete allergens
 * insert supplement
   - favourite supplements (or fill with history element)
+  - delete components
 * insert today's energy
 * insert symptom 
   - show image after selecting the symptom
