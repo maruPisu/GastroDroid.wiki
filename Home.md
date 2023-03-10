@@ -1,6 +1,5 @@
 # TODO
 * remove hash noise from code (front end)
-* set app name
 * set app icon
 * SSL certificate
 * calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
@@ -40,3 +39,4 @@
 * create API calls return id
 * insert meal
   - allergen list
+* set app name
