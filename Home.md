@@ -3,7 +3,6 @@
 * set app icon
 * SSL certificate
 * calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
-* delete entries
 * modify entries
 * fill database
 * translate database
@@ -13,18 +12,18 @@
 * insert supplement
   - favourite supplements (or fill with history element)
   - delete components
-* insert today's energy
+  - components list
+* insert feces 
+  - images
 * insert symptom 
   - show image after selecting the symptom
+* insert today's energy
 * EventsInDay
   - hide floating submenu when back to activity
   - refresh Events List when back to activity
 
 # DOING
-* insert supplement
-  - components list
-* insert feces 
-  - images
+* delete entries
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
