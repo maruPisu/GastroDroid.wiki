@@ -16,7 +16,9 @@
 * insert today's energy
 * insert symptom 
   - show image after selecting the symptom
-* hide floating submenu when back to activity
+* EventsInDay
+  - hide floating submenu when back to activity
+  - refresh Events List when back to activity
 
 # DOING
 * insert supplement
