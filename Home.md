@@ -16,10 +16,9 @@
 * insert today's energy
 * insert symptom 
   - show image after selecting the symptom
+* hide floating submenu when back to activity
 
 # DOING
-* insert meal
-  - allergen list
 * insert supplement
   - components list
 * insert feces 
@@ -37,3 +36,5 @@
 * viewBinding Migration
 * BUG #1 - queries sometimes are too slow (the problem was in the hash encoding, server side)
 * create API calls return id
+* insert meal
+  - allergen list
