@@ -18,6 +18,7 @@
 * insert symptom 
   - show image after selecting the symptom
 * insert today's energy
+* type in Event list
 
 # DOING
 * Insert meal
