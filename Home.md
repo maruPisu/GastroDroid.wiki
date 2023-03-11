@@ -20,6 +20,8 @@
 * insert today's energy
 
 # DOING
+* Insert meal
+  - don´t allow empty meals
 * EventsInDay
   - hide floating submenu when back to activity
   - refresh Events List when back to activity
