@@ -18,11 +18,11 @@
 * insert symptom 
   - show image after selecting the symptom
 * insert today's energy
+
+# DOING
 * EventsInDay
   - hide floating submenu when back to activity
   - refresh Events List when back to activity
-
-# DOING
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
