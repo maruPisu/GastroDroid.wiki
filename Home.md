@@ -23,7 +23,6 @@
   - refresh Events List when back to activity
 
 # DOING
-* delete entries
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
@@ -41,3 +40,4 @@
   - allergen list
   - delete allergens
 * set app name
+* delete elements
