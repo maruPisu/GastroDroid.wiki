@@ -24,7 +24,6 @@
 * Insert meal
   - don´t allow empty meals
 * EventsInDay
-  - hide floating submenu when back to activity
   - refresh Events List when back to activity
 
 # DONE
@@ -44,3 +43,5 @@
   - delete allergens
 * set app name
 * delete elements
+* EventsInDay
+  - hide floating submenu when back to activity
