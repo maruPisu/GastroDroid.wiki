@@ -6,8 +6,6 @@
 * SSL certificate
 * calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
 * modify entries
-* fill database
-* translate database
 * periodical database backup
 * insert meal
   - favourite meals (or fill with history element)
@@ -15,15 +13,9 @@
   - favourite supplements (or fill with history element)
   - delete components
   - components list
-* insert feces 
-  - images
-* insert symptom 
-  - show image after selecting the symptom
 * insert today's energy
 
 # DOING
-* Insert meal
-  - don´t allow empty meals
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
