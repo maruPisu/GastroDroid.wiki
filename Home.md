@@ -18,7 +18,6 @@
 * insert symptom 
   - show image after selecting the symptom
 * insert today's energy
-* type in Event list
 
 # DOING
 * Insert meal
@@ -45,3 +44,4 @@
 * delete elements
 * EventsInDay
   - hide floating submenu when back to activity
+* type in Event list
