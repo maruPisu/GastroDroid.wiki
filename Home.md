@@ -24,8 +24,6 @@
 # DOING
 * Insert meal
   - don´t allow empty meals
-* EventsInDay
-  - refresh Events List when back to activity
 
 # DONE
 * adapt all calls to the new Utils.composeUrl
@@ -47,3 +45,5 @@
 * EventsInDay
   - hide floating submenu when back to activity
 * type in Event list
+* EventsInDay
+  - refresh Events List when back to activity
