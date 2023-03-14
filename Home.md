@@ -16,6 +16,7 @@
 * insert today's energy
 * EventsInDay
   - swipe right-left to change date
+* add "back" button on the top-left corner ?
 
 # DOING
 
