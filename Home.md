@@ -14,6 +14,8 @@
   - delete components
   - components list
 * insert today's energy
+* EventsInDay
+  - swipe right-left to change date
 
 # DOING
 
