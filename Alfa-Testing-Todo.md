@@ -14,4 +14,6 @@
   - reflect changes in front end
 
 # DOING
-* order events in day BY TIME
+
+# DONE
+* sortevents in day BY TIME
