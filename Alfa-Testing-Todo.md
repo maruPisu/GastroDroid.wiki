@@ -12,6 +12,6 @@
   - symptoms
   - allergens
   - reflect changes in front end
-* order events in day BY TIME
 
 # DOING
+* order events in day BY TIME
