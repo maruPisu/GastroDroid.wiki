@@ -16,4 +16,4 @@
 # DOING
 
 # DONE
-* sortevents in day BY TIME
+* sort events in day BY TIME
