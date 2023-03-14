@@ -8,5 +8,9 @@
   - show image after selecting the symptom
 * fill database
 * translate database
+  - feces
+  - symptoms
+  - allergens
+  - reflect changes in front end
 
 # DOING
