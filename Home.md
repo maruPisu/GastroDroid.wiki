@@ -1,5 +1,5 @@
 # TODO
-[[Alfa Testing Todo]]
+[[Alpha Testing Todo]]
 
 * remove hash noise from code (front end)
 * set app icon
