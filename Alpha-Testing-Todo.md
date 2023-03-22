@@ -9,8 +9,6 @@
 * fill database
 
 # DOING
-* translate database
-  - reflect changes in front end
 
 # DONE
 * sort events in day BY TIME
@@ -18,3 +16,4 @@
   - feces
   - symptoms
   - allergens
+  - reflect changes in front end
