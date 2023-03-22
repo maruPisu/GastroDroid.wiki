@@ -7,13 +7,13 @@
 * insert symptom 
   - show image after selecting the symptom
 * fill database
+
+# DOING
 * translate database
   - feces
   - symptoms
   - allergens
   - reflect changes in front end
-
-# DOING
 
 # DONE
 * sort events in day BY TIME
