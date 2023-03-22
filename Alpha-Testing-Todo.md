@@ -10,10 +10,11 @@
 
 # DOING
 * translate database
-  - feces
-  - symptoms
-  - allergens
   - reflect changes in front end
 
 # DONE
 * sort events in day BY TIME
+* translate database
+  - feces
+  - symptoms
+  - allergens
