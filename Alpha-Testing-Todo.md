@@ -1,7 +1,5 @@
 # TODO
 
-* Insert meal
-  - don´t allow empty meals
 * insert feces 
   - images
 * insert symptom 
@@ -17,3 +15,5 @@
   - symptoms
   - allergens
   - reflect changes in front end
+* Insert meal
+  - don´t allow empty meals
