@@ -6,7 +6,6 @@
 * insert symptom 
   - show image and description after selecting the symptom
 * fill database
-* calendar show month name
 
 # DOING
 
@@ -19,3 +18,4 @@
   - reflect changes in front end
 * Insert meal
   - don´t allow empty meals
+* calendar show month name
