@@ -2,9 +2,9 @@
 
 * insert feces 
   - description or image in the list
-  - show image after selecting the symptom
+  - show image and description after selecting the symptom
 * insert symptom 
-  - show image after selecting the symptom
+  - show image and description after selecting the symptom
 * fill database
 
 # DOING
