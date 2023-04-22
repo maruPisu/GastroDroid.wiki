@@ -5,7 +5,7 @@
 * sign off
 
 # DOING
-* wrong data selected from db
+* CALENDAR DOES NOT FIT WELL SOMETIMES
 
 # DONE
 * sort events in day BY TIME
