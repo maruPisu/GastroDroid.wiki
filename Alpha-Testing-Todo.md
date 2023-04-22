@@ -5,7 +5,6 @@
 * sign off
 
 # DOING
-* hide supplement part
 
 # DONE
 * sort events in day BY TIME
@@ -21,3 +20,4 @@
   - show image and description after selecting the symptom
 * insert symptom 
   - show description after selecting the symptom
+* hide supplement part
