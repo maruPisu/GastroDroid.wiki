@@ -3,6 +3,7 @@
 * fill database
 * save user credential
 * sign off
+* BUG#2 clicking in calendar weekday the app crashes
 
 # DOING
 * CALENDAR DOES NOT FIT WELL SOMETIMES
