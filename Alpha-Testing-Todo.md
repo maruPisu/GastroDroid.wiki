@@ -5,6 +5,7 @@
 * sign off
 
 # DOING
+* remove supplement part
 
 # DONE
 * sort events in day BY TIME
