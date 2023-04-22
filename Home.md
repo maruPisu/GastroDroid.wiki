@@ -13,6 +13,10 @@
   - favourite supplements (or fill with history element)
   - delete components
   - components list
+* insert feces 
+  - description or image in the list
+* insert symptom 
+  - show image after selecting the symptom
 * insert today's energy
 * EventsInDay
   - swipe right-left to change date
