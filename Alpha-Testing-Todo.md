@@ -1,9 +1,5 @@
 # TODO
 
-* insert feces 
-  - description or image in the list
-* insert symptom 
-  - show image after selecting the symptom
 * fill database
 * save user credential
 * sign off
