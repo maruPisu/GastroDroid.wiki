@@ -6,7 +6,6 @@
 * BUG#2 clicking in calendar weekday the app crashes
 
 # DOING
-* CALENDAR DOES NOT FIT WELL SOMETIMES
 
 # DONE
 * sort events in day BY TIME
@@ -23,3 +22,4 @@
 * insert symptom 
   - show description after selecting the symptom
 * hide supplement part
+* calendar fit parent
