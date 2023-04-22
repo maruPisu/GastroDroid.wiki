@@ -5,6 +5,7 @@
 * sign off
 
 # DOING
+* wrong data selected from db
 
 # DONE
 * sort events in day BY TIME
