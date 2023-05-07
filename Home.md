@@ -4,7 +4,7 @@
 * remove hash noise from code (front end)
 * set app icon (issue [#5](../issues/5))
 * SSL certificate
-* calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do`
+* calendar localization ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `probably can't do` (issue [#13](../issues/13))
 * modify entries (issue [#6](../issues/6))
 * periodical database backup
 * insert meal
