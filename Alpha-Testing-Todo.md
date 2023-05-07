@@ -1,9 +1,9 @@
 # TODO
 
 * fill database
-* save user credential
-* sign off
-* BUG#2 clicking in calendar weekday the app crashes
+* save user credential (issue [#2](../issues/2))
+* sign off (issue [#3](../issues/3))
+* clicking in calendar weekday the app crashes (issue [#4](../issues/4))
 
 # DOING
 
